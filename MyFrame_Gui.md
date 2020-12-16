@@ -1,0 +1,1 @@
+This class responsible for drawing all game data to user with help class Jframe.
