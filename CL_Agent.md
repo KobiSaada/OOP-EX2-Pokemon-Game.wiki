@@ -25,4 +25,5 @@ speed = 8
 dest = 5
 Note: The destination of the robot represented by the key of the node.
 
-[Pikachu Smiling Pokemon PNG - Free Download](https://user-images.githubusercontent.com/73976733/102287046-43a1ca00-3f42-11eb-88f0-7f77953a916d.png)
+![Pikachu Smiling Pokemon PNG - Free Download](https://user-images.githubusercontent.com/73976733/102287046-43a1ca00-3f42-11eb-88f0-7f77953a916d.png)
+
